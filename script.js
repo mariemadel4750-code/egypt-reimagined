@@ -391,8 +391,8 @@ const WHY = [
 const INSCRIPTIONS = [
   {
     title: { en: "The Rosetta Stone", ar: "حجر رشيد" },
-    img: "assets/lens/0b.jpg",
-    after: "assets/lens/0a.jpg",
+    img: "0b.jpg",
+    after: "0a.jpg",
     ratio: 0.75,
     translit: "Rosetta",
     era: { en: "Ptolemaic, 196 BCE", ar: "البطلمي، 196 ق.م" },
@@ -430,8 +430,8 @@ const INSCRIPTIONS = [
   },
   {
     title: { en: "Merneptah Stele", ar: "لوحة مرنبتاح" },
-    img: "assets/lens/1b.jpg",
-    after: "assets/lens/1a.jpg",
+    img: "1b.jpg",
+    after: "1a.jpg",
     ratio: 0.665,
     translit: "Merneptah",
     era: {
@@ -466,8 +466,8 @@ const INSCRIPTIONS = [
   },
   {
     title: { en: "Weighing of the Heart", ar: "وزن القلب" },
-    img: "assets/lens/2b.jpg",
-    after: "assets/lens/2a.jpg",
+    img: "2b.jpg",
+    after: "2a.jpg",
     ratio: 1.499,
     translit: "Hunefer",
     era: {
@@ -499,8 +499,8 @@ const INSCRIPTIONS = [
   },
   {
     title: { en: "Horus at Edfu", ar: "حورس في إدفو" },
-    img: "assets/lens/3b.jpg",
-    after: "assets/lens/3a.jpg",
+    img: "3b.jpg",
+    after: "3a.jpg",
     ratio: 1.333,
     translit: "Edfu",
     era: { en: "Ptolemaic period", ar: "العصر البطلمي" },
@@ -529,8 +529,8 @@ const INSCRIPTIONS = [
   },
   {
     title: { en: "Royal tomb wall", ar: "حائط مقبرة ملكية" },
-    img: "assets/lens/4b.jpg",
-    after: "assets/lens/4a.jpg",
+    img: "4b.jpg",
+    after: "4a.jpg",
     ratio: 0.8,
     translit: "Duat",
     era: { en: "New Kingdom", ar: "الدولة الحديثة" },
@@ -559,8 +559,8 @@ const INSCRIPTIONS = [
   },
   {
     title: { en: "Offering to Amun", ar: "تقدمة لآمون" },
-    img: "assets/lens/5b.jpg",
-    after: "assets/lens/5a.jpg",
+    img: "5b.jpg",
+    after: "5a.jpg",
     ratio: 0.669,
     translit: "Amun",
     era: { en: "Ancient Egyptian temple relief", ar: "نقش معبد مصري قديم" },
