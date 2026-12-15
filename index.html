@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Egypt Reimagined — See What Time Has Hidden</title>
+    <meta
+      name="description"
+      content="An AI-assisted journey through Egypt's inscriptions, colors, monuments, and living heritage."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='78' font-size='70'%3E%F0%93%82%80%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <div class="progress" id="progress"></div>
+    <div class="grain"></div>
+    <div class="bgart">
+      <div class="g1"></div>
+      <div class="g2"></div>
+      <div class="stars"></div>
+      <svg viewBox="0 0 1440 400" preserveAspectRatio="none">
+        <path
+          d="M0 300 C220 220 440 310 620 250 S980 160 1180 230 1360 300 1440 260 V400 H0Z"
+          fill="rgba(183,101,63,.16)"
+        />
+        <path
+          d="M0 350 C200 280 380 350 610 300 S970 230 1180 290 1350 345 1440 320 V400 H0Z"
+          fill="rgba(197,139,69,.08)"
+        />
+        <g fill="none" stroke="rgba(197,139,69,.25)">
+          <path d="M1100 320 L1180 215 L1260 320Z" />
+          <path d="M160 330 L210 270 L260 330Z" />
+        </g>
+      </svg>
+    </div>
+    <nav>
+      <div class="wrap navin">
+        <a class="brand" href="#top"
+          ><span class="mark">𓂀</span
+          ><span data-i18n="brand">Egypt Reimagined</span></a
+        >
+        <div class="links">
+          <a href="#why" data-i18n="nav.why">The Why</a
+          ><a href="#lens" data-i18n="nav.lens">Hieroglyph Lens</a
+          ><a href="#atlas" data-i18n="nav.atlas">Time Atlas</a
+          ><a href="#visions" data-i18n="nav.visions">Sun Temple</a
+          ><a href="#journeys" data-i18n="nav.journeys">Journeys</a
+          ><a href="#heritage" data-i18n="nav.heritage">Living Heritage</a>
+        </div>
+        <div class="tools">
+          <button class="icon lang" id="langBtn">العربية</button
+          ><button class="icon" id="themeBtn">☀</button
+          ><a class="navcta" href="#lens" data-i18n="nav.cta">Try the Lens</a
+          ><button class="icon menu" id="menuBtn">☰</button>
+        </div>
+      </div>
+    </nav>
+    <main id="top">
+      <div class="herotrack" id="heroTrack">
+        <header class="wrap hero">
+          <div>
+            <span class="eyebrow" data-i18n="hero.eyebrow"
+              >Heritage, decoded by AI</span
+            >
+            <h1>
+              <span data-i18n="hero.t1">Egypt,</span><br /><em
+                data-i18n="hero.t2"
+                >Reimagined.</em
+              >
+            </h1>
+            <p class="lead" data-i18n="hero.lead">
+              What if the walls of Luxor could speak? We turn ancient
+              inscriptions, faded colors, and silent stones into stories you can
+              see, hear, and explore.
+            </p>
+            <div class="btns">
+              <a class="btn btn-gold" href="#lens" data-i18n="hero.cta1"
+                >Try the Hieroglyph Lens</a
+              ><a class="btn btn-ghost" href="#atlas" data-i18n="hero.cta2"
+                >Explore the Atlas</a
+              >
+            </div>
+            <div class="stats">
+              <div>
+                <strong>6</strong
+                ><span data-i18n="hero.s1">Real inscriptions</span>
+              </div>
+              <div>
+                <strong>5,000+</strong
+                ><span data-i18n="hero.s2">Years of stories</span>
+              </div>
+              <div>
+                <strong>2</strong
+                ><span data-i18n="hero.s3">Languages, one heritage</span>
+              </div>
+            </div>
+          </div>
+          <div class="heroart">
+            <div class="stars"></div>
+            <div class="ra" id="ra"></div>
+            <div class="arch">
+              <img
+                id="sphinxImg"
+                src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/29fa0ba8-e649-51a2-928c-ab11f7056708/3b93a7b1-392d-5eeb-a2eb-51f7b0c5411e.jpg"
+                alt="The Great Sphinx of Giza"
+              />
+            </div>
+            <div class="orbit" id="orbit"></div>
+            <div class="dust" id="dust"></div>
+            <div class="scanline"></div>
+            <div class="float f1">
+              <small data-i18n="hero.live">AI Lens · Live</small
+              ><b data-i18n="hero.reading">Reading the wall…</b>
+            </div>
+            <div class="float f2">
+              <small data-i18n="hero.restored">Pigment clarity</small
+              ><b><span data-i18n="hero.enhanced">enhanced</span></b>
+            </div>
+          </div>
+        </header>
+      </div>
+      <section id="why">
+        <div class="wrap">
+          <div class="head reveal">
+            <div>
+              <span class="eyebrow" data-i18n="why.eyebrow">Why we exist</span>
+              <h2 data-i18n="why.title">Heritage everyone can feel.</h2>
+            </div>
+            <p data-i18n="why.lead">
+              Millions stand before Egypt's greatest monuments and see only
+              stone. We close the gap between looking and truly understanding.
+            </p>
+          </div>
+          <div class="vision-band card reveal" id="visionBand">
+            <div class="logo-card" id="logoCard">
+              <div class="lg">
+                <img
+                  class="lg-text"
+                  src="assets/logo-text.png"
+                  alt="Egypt Vision 2030"
+                />
+                <div class="mark-wrap">
+                  <img class="lg-mark" src="assets/logo-mark.png" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="vbcopy">
+              <span class="eyebrow" data-i18n="vision.eyebrow"
+                >Aligned with Egypt Vision 2030</span
+              >
+              <h3 data-i18n="vision.title">
+                Tourism as a driver of sustainable growth.
+              </h3>
+              <p data-i18n="vision.text"></p>
+              <div class="vmini">
+                <span data-i18n="vision.1">Better visitor experience</span
+                ><span data-i18n="vision.2">Heritage protection</span
+                ><span data-i18n="vision.3">More inclusive growth</span>
+              </div>
+            </div>
+          </div>
+          <div class="why-grid" id="whyGrid"></div>
+        </div>
+      </section>
+      <section id="lens" class="lens">
+        <div class="wrap">
+          <div class="head reveal">
+            <div>
+              <span class="eyebrow" data-i18n="lens.eyebrow"
+                >Signature experience</span
+              >
+              <h2 data-i18n="lens.title">The Hieroglyph Lens.</h2>
+            </div>
+            <p data-i18n="lens.lead">
+              Six real inscriptions. Glowing hotspots. Restored pigment clarity.
+              Tap a sign to read it.
+            </p>
+          </div>
+          <div class="lensbox card reveal">
+            <div class="lensbar">
+              <div class="status">
+                <span class="dot"></span
+                ><span data-i18n="lens.status"
+                  >AI reading aid · 6 real inscriptions</span
+                >
+              </div>
+              <div class="btns">
+                <button class="btn btn-gold btn-sm" id="scanBtn">
+                  ✦ <span data-i18n="lens.scan">Scan with AI</span></button
+                ><button
+                  class="btn btn-ghost btn-sm"
+                  id="chatOpen"
+                  data-i18n="lens.live"
+                >
+                  Ask Live AI
+                </button>
+              </div>
+            </div>
+            <div class="lensmain">
+              <div class="lenslist" id="lensList"></div>
+              <div class="lensview">
+                <div class="stage" id="stage">
+                  <img
+                    class="before"
+                    id="imgBefore"
+                    alt="Original inscription"
+                  /><img
+                    class="after"
+                    id="imgAfter"
+                    alt="Restored inscription"
+                  />
+                  <div class="wash" id="wash"></div>
+                  <span class="slabel left" data-i18n="lens.original"
+                    >Original</span
+                  ><span class="slabel right" data-i18n="lens.restored"
+                    >Restored</span
+                  >
+                  <div class="divider" id="divider"><span>↔</span></div>
+                  <div id="hotspots"></div>
+                  <div class="scan" id="scan">
+                    <div class="ring"></div>
+                    <span data-i18n="lens.analyzing"
+                      >Analyzing inscription…</span
+                    >
+                  </div>
+                </div>
+                <input
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="100"
+                  class="slider"
+                  id="compare"
+                  dir="ltr"
+                />
+                <div class="clbl" dir="ltr">
+                  <span
+                    >◀
+                    <span data-i18n="lens.restored"
+                      >AI visualisation</span
+                    ></span
+                  ><span
+                    ><span data-i18n="lens.original">Original</span> ▶</span
+                  >
+                </div>
+                <div class="linfo">
+                  <div class="tbox">
+                    <div class="lbl" data-i18n="lens.selected">
+                      Selected sign
+                    </div>
+                    <div class="hiero" id="lHiero">𓋹</div>
+                    <div class="meaning" id="lMeaning"></div>
+                    <div class="context" id="lContext"></div>
+                    <div class="actions">
+                      <button class="btn btn-ghost btn-sm" id="listenBtn">
+                        🔊
+                        <span data-i18n="lens.listen"
+                          >Hear the name</span
+                        ></button
+                      ><button class="btn btn-ghost btn-sm" id="holdBtn">
+                        👁 <span data-i18n="lens.hold">Hold for original</span>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="tbox">
+                    <div class="lbl" data-i18n="lens.palette">
+                      Original palette
+                    </div>
+                    <div class="palette" id="palette"></div>
+                    <p
+                      style="font-size: 0.69rem; margin-top: 10px"
+                      data-i18n="lens.note"
+                    >
+                      Pigment traces enhanced for clarity. Interpretive, not the
+                      original appearance.
+                    </p>
+                    <div
+                      id="chips"
+                      style="
+                        display: flex;
+                        gap: 5px;
+                        flex-wrap: wrap;
+                        margin-top: 9px;
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="upload" id="dropZone">
+              <div class="upicon">⬆</div>
+              <div class="upcopy">
+                <b data-i18n="up.title">Upload your own inscription</b
+                ><small data-i18n="up.note"
+                  >Preview and simulate an AI scan. Connect a backend later for
+                  live analysis.</small
+                >
+              </div>
+              <div class="btns">
+                <img class="upprev" id="upPrev" /><label
+                  class="btn btn-ghost btn-sm"
+                  for="fileInput"
+                  data-i18n="up.choose"
+                  >Choose image</label
+                ><input type="file" id="fileInput" accept="image/*" /><button
+                  class="btn btn-gold btn-sm"
+                  id="analyzeBtn"
+                  data-i18n="up.analyze"
+                >
+                  Analyze
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="cartouche">
+        <div class="wrap">
+          <div class="cart card reveal">
+            <div>
+              <span class="eyebrow" data-i18n="cart.eyebrow"
+                >Your name, in eternity</span
+              >
+              <h2 data-i18n="cart.title">Write your name in hieroglyphs.</h2>
+              <p data-i18n="cart.lead">
+                Type in Arabic or English. We turn it into a phonetic cartouche
+                and pronounce the reconstructed name — not the modern Arabic
+                reading.
+              </p>
+              <form id="cartForm">
+                <input
+                  id="cartInput"
+                  maxlength="24"
+                  placeholder="اكتب اسمك… / Type your name…"
+                /><button class="btn btn-gold" data-i18n="cart.make">
+                  Create cartouche
+                </button>
+              </form>
+              <p
+                style="font-size: 0.63rem; margin-top: 9px"
+                data-i18n="cart.note"
+              >
+                Phonetic transliteration, not a translation. Egyptian writing
+                recorded consonants.
+              </p>
+            </div>
+            <div class="cartout">
+              <div class="cartouche">
+                <div class="cartglyphs" id="cartGlyphs">𓄿𓃀</div>
+              </div>
+              <div class="cartname" id="cartName" data-i18n="cart.placeholder">
+                Your name
+              </div>
+              <div class="btns">
+                <button class="btn btn-ghost btn-sm" id="cartSound">
+                  🔊
+                  <span data-i18n="cart.sound"
+                    >Hear the transliteration</span
+                  ></button
+                ><button
+                  class="btn btn-ghost btn-sm"
+                  id="cartDownload"
+                  data-i18n="cart.download"
+                >
+                  Download
+                </button>
+              </div>
+              <small id="cartSoundText" data-i18n="cart.small"
+                >A personal souvenir — share it, print it, keep it.</small
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="atlas">
+        <div class="wrap">
+          <div class="head reveal">
+            <div>
+              <span class="eyebrow" data-i18n="atlas.eyebrow">Time Atlas</span>
+              <h2 data-i18n="atlas.title">
+                Travel through time and beyond borders.
+              </h2>
+            </div>
+            <p data-i18n="atlas.lead">
+              Click an era on the map, or follow Egyptian artifacts to the
+              museums where they live today.
+            </p>
+          </div>
+          <div class="switch">
+            <button class="active" data-mode="eras" data-i18n="atlas.mode1">
+              Era Map</button
+            ><button data-mode="world" data-i18n="atlas.mode2">
+              Egypt Scattered
+            </button>
+          </div>
+          <div id="erasPanel">
+            <div class="atlas reveal">
+              <div class="mapwrap">
+                <div class="egmap">
+                  <svg viewBox="0 0 400 500">
+                    <defs>
+                      <linearGradient id="eg" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#8a5a34" />
+                        <stop offset="1" stop-color="#4b2d1d" />
+                      </linearGradient>
+                    </defs>
+                    <path
+                      d="M70 85 L250 65 L285 45 L330 85 L310 135 L330 260 L300 380 L285 455 L130 445 L80 390 L55 260 L65 150 Z"
+                      fill="url(#eg)"
+                      stroke="#c58b45"
+                      stroke-width="1.3"
+                      opacity=".85"
+                    />
+                    <path
+                      d="M235 70 C220 150 245 210 230 280 S235 390 250 445"
+                      fill="none"
+                      stroke="#93a17d"
+                      stroke-width="2"
+                      opacity=".7"
+                    />
+                  </svg>
+                  <div id="eraPins"></div>
+                </div>
+              </div>
+              <div class="eraf" id="eraFeature"></div>
+            </div>
+          </div>
+          <div id="worldPanel" hidden>
+            <div class="worldwrap reveal">
+              <div class="worldmap">
+                <img
+                  class="worldbg"
+                  src="https://upload.wikimedia.org/wikipedia/commons/8/83/Equirectangular_projection_SW.jpg"
+                  alt="World map"
+                />
+                <div class="vignette"></div>
+                <div class="mapborder"></div>
+                <div id="countryLabels"></div>
+                <svg
+                  viewBox="0 0 1000 500"
+                  preserveAspectRatio="none"
+                  id="worldLines"
+                  style="
+                    position: absolute;
+                    inset: 0;
+                    width: 100%;
+                    height: 100%;
+                    pointer-events: none;
+                  "
+                ></svg>
+                <div id="worldPins"></div>
+                <div class="maprobot" id="mapRobot">
+                  <div class="bubble" data-i18n="atlas.robot">
+                    Pick a glowing location. I will tell you how the object
+                    travelled.
+                  </div>
+                </div>
+                <div class="artifact" id="artifact"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="visions" class="vsec">
+        <div class="wrap">
+          <div class="sl card">
+            <div class="sl-text">
+              <span class="eyebrow"
+                ><span class="en">Sacred light</span
+                ><span class="ar">النور المقدس</span></span
+              >
+              <h2>
+                <span class="en">The temple was built around the sun.</span
+                ><span class="ar">المعبد اتبنى حوالين الشمس.</span>
+              </h2>
+              <p>
+                <span class="en"
+                  >Move through the year and watch the light enter the
+                  sanctuary. On two days, Abu Simbel’s inner chamber is touched
+                  by the sun.</span
+                ><span class="ar"
+                  >اتحرك خلال السنة وشوف النور وهو داخل قدس الأقداس. يومين بس في
+                  السنة الشمس بتوصل لقلب معبد أبو سمبل.</span
+                >
+              </p>
+              <div class="sl-btns">
+                <button class="btn btn-gold" id="play">
+                  <span class="en">Play the year</span
+                  ><span class="ar">شغّل السنة</span></button
+                ><button class="btn btn-ghost" data-d="53">
+                  <span class="en">22 Feb</span
+                  ><span class="ar">22 فبراير</span></button
+                ><button class="btn btn-ghost" data-d="295">
+                  <span class="en">22 Oct</span
+                  ><span class="ar">22 أكتوبر</span>
+                </button>
+              </div>
+              <label class="sl-bd"
+                ><span class="en">The sun on your birthday</span
+                ><span class="ar">شمس يوم ميلادك</span
+                ><input type="date" id="bd"
+              /></label>
+              <p id="bdOut" aria-live="polite"></p>
+              <button class="btn btn-ghost" id="save" hidden>
+                <span class="en">Save my card</span
+                ><span class="ar">احفظ الكارت</span>
+              </button>
+              <small
+                ><span class="en"
+                  >Simplified astronomical model for storytelling, not a precise
+                  simulation.</span
+                ><span class="ar"
+                  >نموذج فلكي مبسط للحكي، مش محاكاة دقيقة.</span
+                ></small
+              >
+            </div>
+            <div class="sl-art">
+              <svg
+                id="temple"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 800 520"
+                width="800"
+                height="520"
+                preserveAspectRatio="xMidYMax slice"
+              >
+                <defs>
+                  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#8d5a33" />
+                    <stop offset="1" stop-color="#3b2214" />
+                  </linearGradient>
+                  <radialGradient id="glow">
+                    <stop offset="0" stop-color="#ffe9b0" />
+                    <stop offset=".35" stop-color="#f5b94a" />
+                    <stop offset="1" stop-color="#f5b94a" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="800" height="520" fill="url(#sky)" />
+                <path
+                  d="M60 400L100 110H700L740 400Z"
+                  fill="#4a2b19"
+                  stroke="#c48a45"
+                  stroke-width="2"
+                />
+                <path d="M100 135H700" stroke="#c48a45" opacity=".6" />
+                <g transform="translate(170 175)">
+                  <path d="M-24 34Q0 -16 24 34L30 66H-30Z" fill="#8a5a34" />
+                  <ellipse cy="33" rx="13" ry="17" fill="#c08c58" />
+                  <path d="M-28 66H28L34 128H-34Z" fill="#a8744a" />
+                  <path
+                    d="M-24 128H-4V205H-24ZM4 128H24V205H4Z"
+                    fill="#95633d"
+                  />
+                  <rect x="-38" y="205" width="76" height="20" fill="#6e452a" />
+                </g>
+                <g transform="translate(280 175)">
+                  <path d="M-24 34Q0 -16 24 34L30 66H-30Z" fill="#8a5a34" />
+                  <ellipse cy="33" rx="13" ry="17" fill="#c08c58" />
+                  <path d="M-28 66H28L34 128H-34Z" fill="#a8744a" />
+                  <path
+                    d="M-24 128H-4V205H-24ZM4 128H24V205H4Z"
+                    fill="#95633d"
+                  />
+                  <rect x="-38" y="205" width="76" height="20" fill="#6e452a" />
+                </g>
+                <g transform="translate(520 175)">
+                  <path d="M-24 34Q0 -16 24 34L30 66H-30Z" fill="#8a5a34" />
+                  <ellipse cy="33" rx="13" ry="17" fill="#c08c58" />
+                  <path d="M-28 66H28L34 128H-34Z" fill="#a8744a" />
+                  <path
+                    d="M-24 128H-4V205H-24ZM4 128H24V205H4Z"
+                    fill="#95633d"
+                  />
+                  <rect x="-38" y="205" width="76" height="20" fill="#6e452a" />
+                </g>
+                <g transform="translate(630 175)">
+                  <path d="M-24 34Q0 -16 24 34L30 66H-30Z" fill="#8a5a34" />
+                  <ellipse cy="33" rx="13" ry="17" fill="#c08c58" />
+                  <path d="M-28 66H28L34 128H-34Z" fill="#a8744a" />
+                  <path
+                    d="M-24 128H-4V205H-24ZM4 128H24V205H4Z"
+                    fill="#95633d"
+                  />
+                  <rect x="-38" y="205" width="76" height="20" fill="#6e452a" />
+                </g>
+                <path
+                  d="M355 400V255H445V400Z"
+                  fill="#1c0f08"
+                  stroke="#c48a45"
+                  stroke-width="2"
+                />
+                <g id="idol">
+                  <circle cx="400" cy="318" r="14" fill="#e0a55c" />
+                  <path d="M380 335H420L426 400H374Z" fill="#c98f4c" />
+                </g>
+                <rect y="400" width="800" height="120" fill="#2a180e" />
+                <polygon id="beam" fill="#ffd98a" opacity=".22" />
+                <g id="sun">
+                  <circle r="65" fill="url(#glow)" />
+                  <circle r="24" fill="#ffe2a0" />
+                </g>
+              </svg>
+              <div class="sl-panel">
+                <div><span id="date"></span><b id="state"></b></div>
+                <input
+                  type="range"
+                  id="day"
+                  min="1"
+                  max="365"
+                  value="204"
+                  aria-label="Day of the year"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="journeys">
+        <div class="wrap">
+          <div class="head reveal">
+            <div>
+              <span class="eyebrow" data-i18n="j.eyebrow">Journeys</span>
+              <h2 data-i18n="j.title">Not tours. Time travel.</h2>
+            </div>
+            <p data-i18n="j.lead">
+              Story-led itineraries built around a question, a period, or a
+              single unforgettable place.
+            </p>
+          </div>
+          <div class="jgrid" id="journeysGrid"></div>
+        </div>
+      </section>
+      <section id="heritage" class="heritage">
+        <div class="wrap">
+          <div class="head reveal">
+            <div>
+              <span class="eyebrow" data-i18n="h.eyebrow">Living Heritage</span>
+              <h2 data-i18n="h.title">Egypt is not only ancient.</h2>
+            </div>
+            <p data-i18n="h.lead">
+              The past survives in hands, songs, streets, and recipes. This is
+              the Egypt that is still being written.
+            </p>
+          </div>
+          <div class="hgrid" id="heritageGrid"></div>
+        </div>
+      </section>
+      <section id="lab">
+        <div class="wrap center">
+          <div class="reveal">
+            <span class="eyebrow" data-i18n="lab.eyebrow">The Lab</span>
+            <h2 data-i18n="lab.title">Go deeper. Keep it alive.</h2>
+            <p class="lead" data-i18n="lab.lead">
+              Membership funds new restorations, expert reviews, and free access
+              for Egyptian students.
+            </p>
+            <div class="toggle">
+              <button
+                class="active"
+                data-bill="monthly"
+                data-i18n="lab.monthly"
+              >
+                Monthly</button
+              ><button data-bill="yearly" data-i18n="lab.yearly">
+                Yearly · save 20%
+              </button>
+            </div>
+          </div>
+          <div class="plans" id="plansGrid"></div>
+          <div class="b2b card reveal">
+            <div>
+              <h3 data-i18n="lab.b2bT">Schools, guides & museums</h3>
+              <p data-i18n="lab.b2bD">
+                Bring the Lens into your classroom or tour. Custom bilingual
+                packs and licensed content.
+              </p>
+            </div>
+            <button class="btn btn-ghost" id="b2bBtn" data-i18n="lab.b2bC">
+              Request a pilot
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <a class="brand" href="#top"
+          ><span class="mark">𓂀</span
+          ><span data-i18n="brand">Egypt Reimagined</span></a
+        >
+        <div>
+          <div data-i18n="footer.copy">
+            © 2026 Egypt Reimagined. Built with curiosity and respect.
+          </div>
+          <div class="credits" data-i18n="footer.credit">
+            Photography: Wikimedia Commons, The Met Open Access, official museum
+            sources.
+          </div>
+        </div>
+        <div class="btns">
+          <a href="#why" data-i18n="footer.about">About</a
+          ><a href="#lab" data-i18n="footer.support">Support</a
+          ><a href="#top" data-i18n="footer.top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <button class="fab" id="fab">
+      <span class="orb"></span
+      ><span data-i18n="ai.fab">Ask the Scribe</span></button
+    ><button class="audio-stop" id="audioStop">
+      ⏹ <span data-i18n="audio.stop">Stop audio</span>
+    </button>
+    <aside class="chat" id="chat">
+      <div class="ch">
+        <div>
+          <b data-i18n="ai.name">The Scribe</b
+          ><small data-i18n="ai.demo">Curated knowledge · online</small>
+        </div>
+        <button class="cx" id="chatClose">×</button>
+      </div>
+      <div class="cb" id="chatBody"></div>
+      <div class="chips" id="chatChips"></div>
+      <form class="cf" id="chatForm">
+        <input id="chatInput" placeholder="Ask about Egypt…" /><button>
+          ↑
+        </button>
+      </form>
+    </aside>
+    <div class="vmodal" id="vmodal"></div>
+    <div class="modal" id="modal">
+      <div class="mbox">
+        <button class="x" id="modalClose">×</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+    <script src="motion.js"></script>
+    <script src="extra.js"></script>
+  </body>
+</html>
